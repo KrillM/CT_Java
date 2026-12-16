@@ -1,17 +1,18 @@
-package I02_Condition;
+package Chap01_JavaRecovery.I02_Condition;
 
 import java.util.Scanner;
 
-public class N15_10950 {
+public class N19_10951 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
-        int num = scan.nextInt();
 
-        while (num > 0){
+        while (scan.hasNextInt()){
             int x = scan.nextInt();
             int y = scan.nextInt();
+
             System.out.println(x+y);
-            num--;
         }
+
+        scan.close();
     }
 }

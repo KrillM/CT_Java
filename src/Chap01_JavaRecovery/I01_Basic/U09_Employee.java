@@ -1,4 +1,4 @@
-package I01_Basic;
+package Chap01_JavaRecovery.I01_Basic;
 
 /*
 

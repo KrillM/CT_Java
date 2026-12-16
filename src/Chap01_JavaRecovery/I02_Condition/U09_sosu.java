@@ -1,4 +1,4 @@
-package I02_Condition;
+package Chap01_JavaRecovery.I02_Condition;
 
 // 1 20
 

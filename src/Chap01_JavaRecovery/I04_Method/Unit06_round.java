@@ -30,8 +30,6 @@ public class Unit06_round {
                 colRow--;
             }
         }
-
-
         return x;
     }
 

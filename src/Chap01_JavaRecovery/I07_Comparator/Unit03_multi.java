@@ -20,6 +20,12 @@ public class Unit03_multi {
             return Integer.compare(a[0], b[0]);
         });
 
+        for(int i=0;i<employees.length;i++){
+            for(int j=0;j<employees[i].length;j++){
+                System.out.print(employees[i][j]+" ");
+            }
+            System.out.println();
+        }
 
     }
 }
